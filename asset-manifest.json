@@ -1,21 +1,21 @@
 {
   "files": {
     "main.css": "https://stimulize.org/static/css/main.2849a661.css",
-    "main.js": "https://stimulize.org/static/js/main.ac5ec5b5.js",
-    "static/css/816.65d6b5da.chunk.css": "https://stimulize.org/static/css/816.65d6b5da.chunk.css",
-    "static/js/816.309f6eed.chunk.js": "https://stimulize.org/static/js/816.309f6eed.chunk.js",
+    "main.js": "https://stimulize.org/static/js/main.8bcf7bbf.js",
+    "static/css/391.0182a7c5.chunk.css": "https://stimulize.org/static/css/391.0182a7c5.chunk.css",
+    "static/js/391.897d20a4.chunk.js": "https://stimulize.org/static/js/391.897d20a4.chunk.js",
     "static/js/453.eae8a547.chunk.js": "https://stimulize.org/static/js/453.eae8a547.chunk.js",
     "static/js/124.958aee23.chunk.js": "https://stimulize.org/static/js/124.958aee23.chunk.js",
     "index.html": "https://stimulize.org/index.html",
     "main.2849a661.css.map": "https://stimulize.org/static/css/main.2849a661.css.map",
-    "main.ac5ec5b5.js.map": "https://stimulize.org/static/js/main.ac5ec5b5.js.map",
-    "816.65d6b5da.chunk.css.map": "https://stimulize.org/static/css/816.65d6b5da.chunk.css.map",
-    "816.309f6eed.chunk.js.map": "https://stimulize.org/static/js/816.309f6eed.chunk.js.map",
+    "main.8bcf7bbf.js.map": "https://stimulize.org/static/js/main.8bcf7bbf.js.map",
+    "391.0182a7c5.chunk.css.map": "https://stimulize.org/static/css/391.0182a7c5.chunk.css.map",
+    "391.897d20a4.chunk.js.map": "https://stimulize.org/static/js/391.897d20a4.chunk.js.map",
     "453.eae8a547.chunk.js.map": "https://stimulize.org/static/js/453.eae8a547.chunk.js.map",
     "124.958aee23.chunk.js.map": "https://stimulize.org/static/js/124.958aee23.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.2849a661.css",
-    "static/js/main.ac5ec5b5.js"
+    "static/js/main.8bcf7bbf.js"
   ]
 }
